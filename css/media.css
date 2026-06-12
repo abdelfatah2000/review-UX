@@ -1,0 +1,529 @@
+@media (min-width: 768px) {
+  #hero {
+    padding-top: 144px;
+    padding-bottom: 64px;
+  }
+  #hero .container {
+    padding-inline: 32px;
+  }
+
+  .hero__trending {
+    font-size: 14px;
+    line-height: 20px;
+    padding: 8px 16px;
+  }
+  .hero__content .content__title h2 {
+    font-size: 72px;
+    line-height: 90px;
+  }
+  .hero__content .content__title {
+    margin-bottom: 32px;
+  }
+
+  .hero__content .content__body {
+    padding: 16px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .hero__content .content__btn .flex > div {
+    gap: 16px;
+  }
+  .hero__content .content__btn button {
+    padding: 16px 32px;
+    font-size: 20px;
+    line-height: 20px;
+  }
+  .hero__img__badge {
+    padding: 8px 16px;
+    top: -16px;
+    right: -16px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .hero__img .img-container {
+    height: 384px;
+  }
+  /* ! END HERO STYLES */
+  /* ! START ARTICLES STYLES */
+  #articles {
+    padding-block: 80px;
+  }
+  #articles .container {
+    padding-inline: 24px;
+  }
+  .articles-header {
+    margin-bottom: 48px;
+  }
+  .articles-header h2 {
+    font-size: 48px;
+    line-height: 48px;
+  }
+  .article-item {
+    padding: 32px;
+    margin-bottom: 32px;
+    box-shadow: 4px 4px #000;
+  }
+  .article-item .img-container {
+    margin-bottom: 12px;
+    margin-right: 24px;
+  }
+  .article-item .card-img img {
+    width: 160px;
+    height: 128px;
+  }
+  .article-item .img-badge {
+    position: absolute;
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+  }
+  .article-item .card-body .category-badge {
+    font-size: 12px;
+    line-height: 16px;
+    margin-bottom: 12px;
+    padding: 4px 12px;
+  }
+  .article-item .card-body .article-title {
+    font-size: 24px;
+    line-height: 32px;
+    margin-bottom: 12px;
+  }
+  .article-item .card-body .article-body {
+    font-size: 18px;
+    line-height: 29px;
+    margin-bottom: 16px;
+  }
+  .article-info .info-item {
+    font-size: 14px;
+    line-height: 20px;
+    width: 50%;
+  }
+  .article-info .flex {
+    flex-wrap: wrap;
+    flex-direction: row;
+  }
+  #articles .more-btn {
+    margin-top: 48px;
+  }
+  #articles .more-btn button {
+    padding: 16px 48px;
+    font-size: 20px;
+    line-height: 28px;
+  }
+  .articles__meta .trending {
+    padding: 32px;
+    margin-bottom: 32px;
+  }
+  .articles__meta .trending h4 {
+    font-size: 30px;
+    line-height: 36px;
+    margin-block: 0 24px;
+  }
+  .trending-item:not(:last-child) {
+    margin-bottom: 24px;
+  }
+  .trending-item .item-number {
+    font-size: 36px;
+    line-height: 40px;
+    margin-right: 16px;
+  }
+  .trending-item .item-body h5 {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .trending-item .item-body p {
+    margin-top: 4px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .articles-category {
+    padding: 32px;
+  }
+  .articles-category h4 {
+    margin-block: 0 24px;
+    font-size: 30px;
+    line-height: 36px;
+  }
+  .categories-body .category-item {
+    padding: 12px 16px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .categories-body .category-item:not(:last-child) {
+    margin-bottom: 12px;
+  }
+  .articles-header .header-badge {
+    display: block;
+  }
+  /* ! END ARTICLES STYLES */
+  /* ! START AUTHORS STYLES */
+  #authors {
+    padding-block: 80px;
+  }
+  .author__header {
+    margin-bottom: 64px;
+  }
+  .author__header h2 {
+    margin-block: 0 16px;
+    font-size: 48px;
+    line-height: 48px;
+  }
+  .author__header span {
+    font-size: 20px;
+    line-height: 28px;
+  }
+  .author__header div {
+    margin-block: 16px 0;
+    height: 8px;
+    width: 128px;
+  }
+  .author-card {
+    padding: 32px;
+  }
+  .author-img {
+    margin-bottom: 24px;
+  }
+  .author-img img {
+    height: 128px;
+    width: 128px;
+  }
+  .author-img__badge {
+    font-size: 12px;
+    line-height: 16px;
+    padding: 4px 8px;
+  }
+  .author-name {
+    font-size: 30px;
+    line-height: 36px;
+    margin-block: 0 8px;
+  }
+  .author-title {
+    margin-bottom: 16px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .author-desc {
+    margin-block: 0 24px;
+    font-size: 16px;
+    line-height: 26px;
+  }
+  /* ! END AUTHORS STYLES */
+  /* ! START COMMUNITY STYLES */
+  #community {
+    padding-block: 80px;
+  }
+  #community .container {
+    padding-inline: 24px;
+  }
+  .community__header {
+    margin-bottom: 64px;
+  }
+  .community__header h2 {
+    margin-block: 0 16px;
+    font-size: 48px;
+    line-height: 48px;
+  }
+  .community__header span {
+    font-size: 20px;
+    line-height: 28px;
+  }
+  .community__header div {
+    margin-block: 16px 0;
+    height: 8px;
+    width: 128px;
+  }
+  .join-community h4 {
+    font-size: 36px;
+    line-height: 40px;
+    margin-block: 0 32px;
+  }
+  .join-community p {
+    font-size: 20px;
+    line-height: 33px;
+    margin-block: 0 32px;
+    padding: 16px;
+  }
+  .benefits .benefit-item:not(:last-child) {
+    margin-bottom: 24px;
+  }
+  .benefits .benefit-icon {
+    margin-right: 16px;
+    width: 48px;
+    height: 48px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .benefits .benefit-content {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .join-btn {
+    margin-top: 48px;
+  }
+  .join-btn button {
+    cursor: pointer;
+    padding: 24px 48px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+  .community-reviews {
+    padding: 40px;
+  }
+  .community-reviews h5 {
+    margin-block: 0 32px;
+    font-size: 30px;
+    line-height: 36px;
+  }
+  .review-item {
+    padding: 16px;
+  }
+  .review-item:not(:last-child) {
+    margin-bottom: 32px;
+  }
+  .review-item p {
+    margin-block: 0 16px;
+    font-size: 18px;
+    line-height: 29px;
+  }
+  .reviewer-img {
+    width: 48px;
+    height: 48px;
+    margin-right: 16px;
+  }
+  .reviewer-info h6 {
+    margin: 0;
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .reviewer-info span {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  /* ! END COMMUNITY STYLES */
+  #footer {
+    padding-block: 80px;
+  }
+  #footer .container {
+    padding-inline: 24px;
+  }
+  #footer .flex .flex {
+    flex-direction: row;
+  }
+  .footer__header .header-icon {
+    width: 64px;
+    height: 64px;
+    margin-right: 16px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+  .footer__header h2 {
+    font-size: 30px;
+    line-height: 36px;
+  }
+  .footer__header {
+    margin-bottom: 32px;
+  }
+  .footer__header p {
+    margin-block: 0 32px;
+    font-size: 18px;
+    line-height: 29px;
+  }
+  .footer-categories h4 {
+    margin-block: 0 32px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+  .footer-categories li {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .footer-categories li:not(:last-child) {
+    margin-bottom: 16px;
+  }
+  .footer-news h4 {
+    margin-block: 0 32px;
+    font-size: 24px;
+    line-height: 32px;
+  }
+  .footer-news p {
+    margin-block: 0 24px;
+    font-size: 18px;
+    line-height: 29px;
+  }
+  .footer-news input {
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+  .footer-news input::placeholder {
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .footer-news button {
+    padding-block: 16px;
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .copyrights {
+    padding-top: 32px;
+  }
+  .copyrights-body p {
+    margin-block: 0;
+    font-size: 18px;
+    line-height: 28px;
+  }
+  .copyrights-body a {
+    font-size: 14px;
+    line-height: 24px;
+  }
+
+  .nav .container {
+    padding: 16px;
+  }
+  .nav .container .flex {
+    padding: 12px 24px;
+  }
+  .nav .container .flex a h1 {
+    font-size: 30px;
+    line-height: 36px;
+  }
+  .nav .container .nav-links {
+    width: 42px;
+    height: 42px;
+  }
+
+  .author__shapes div:nth-child(1) {
+  background-color: rgb(0, 0, 0);
+  width: 160px;
+  height: 160px;
+  top: 40px;
+  right: 40px;
+}
+.author__shapes div:nth-child(2) {
+  width: 128px;
+  height: 128px;
+  bottom: 40px;
+  left: 40px;
+}
+}
+
+@media (min-width: 1200px) {
+  #hero .container {
+    margin-inline: 118px;
+    padding-inline: 32px;
+  }
+  #hero .container > div {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  #hero .container .hero__content,
+  #hero .container .hero__img {
+    flex: 1 1 0%;
+    width: 50%;
+  }
+  .hero__img .img-container {
+    transform: rotate(2deg);
+  }
+
+  .hero__img .img-container:hover {
+    transform: translate(-2px, -2px) rotate(2deg);
+  }
+
+  /* ! START ARTICLES STYLES */
+  #articles .container {
+    padding-inline: 24px;
+    margin-inline: 118.8px;
+  }
+  #articles .container .flex {
+    flex-direction: row;
+  }
+  .articles__body {
+    flex: 2;
+  }
+  .articles__meta {
+    flex: 1;
+    position: sticky;
+    align-self: flex-start;
+    top: 0;
+  }
+  .article-info .info-item {
+    width: max-content;
+  }
+  .article-info .info-item:nth-child(1) {
+    flex: 3;
+  }
+  .article-info .info-item:nth-child(2),
+  .article-info .info-item:nth-child(3) {
+    flex: 2;
+  }
+  .article-info .info-item:nth-child(4) {
+    flex: 1;
+  }
+  /* ! END ARTICLES STYLES */
+  /* ! START AUTHORS STYLES */
+  #authors .container {
+    padding-inline: 24px;
+    margin-inline: 118.8px;
+  }
+  .author__body .flex {
+    flex-direction: row;
+  }
+  /* ! END AUTHORS STYLES */
+  /* ! START COMMUNITY STYLES */
+  #community .container {
+    padding-inline: 24px;
+    margin-inline: 118.8px;
+  }
+  .community__body .flex {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  /* ! END COMMUNITY STYLES */
+  #footer .container {
+    padding-inline: 24px;
+    margin-inline: 118.8px;
+  }
+  #footer .flex {
+    flex-direction: row;
+  }
+  .nav-menu,
+  .nav-button {
+    display: inline;
+  }
+  .nav-links {
+    display: none;
+  }
+  .nav-menu li {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 600;
+    transition: all 0.3s;
+  }
+  .nav-menu li:hover {
+    color: #ff7a50;
+  }
+  .nav-menu li i {
+    font-size: 12px;
+    line-height: 18px;
+    color: #d1d5dc;
+    margin-left: 16px;
+  }
+  .nav-button {
+    padding: 8px 16px;
+    width: fit-content;
+    background-color: rgb(255, 209, 91);
+    cursor: pointer;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .nav .container {
+  padding: 16px;
+  margin-inline: 120.40px;
+}
+}
